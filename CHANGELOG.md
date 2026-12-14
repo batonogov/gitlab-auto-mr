@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.10.3](https://github.com/batonogov/gitlab-auto-mr/compare/v1.10.2...v1.10.3) (2026-12-14)
+
+
+### Maintenance
+
+* **deps:** bump alpine ([#194](https://github.com/batonogov/gitlab-auto-mr/issues/194)) ([2aa107e](https://github.com/batonogov/gitlab-auto-mr/commit/2aa107e697e32edee3323a9d6e6992a8afb7410d))
+* **deps:** bump the docker-dependencies group with 2 updates ([#189](https://github.com/batonogov/gitlab-auto-mr/issues/189)) ([3175f82](https://github.com/batonogov/gitlab-auto-mr/commit/3175f827c5ad9c5125558cb82a515734cae553f2))
+* **deps:** bump the github-actions group across 1 directory with 5 updates ([#195](https://github.com/batonogov/gitlab-auto-mr/issues/195)) ([3186a94](https://github.com/batonogov/gitlab-auto-mr/commit/3186a94e48fb05eb8008b13a4c00791f54fbf891))
+* **deps:** bump the github-actions group with 3 updates ([#188](https://github.com/batonogov/gitlab-auto-mr/issues/188)) ([db6ecf9](https://github.com/batonogov/gitlab-auto-mr/commit/db6ecf945f38215501c1cad79142b3da8245906d))
+
 ## [1.10.2](https://github.com/batonogov/gitlab-auto-mr/compare/v1.10.1...v1.10.2) (2026-11-02)
 
 
