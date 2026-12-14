@@ -20,7 +20,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo \
     -o gitlab_auto_mr .
 
 # Final stage
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 RUN apk --no-cache --no-scripts add ca-certificates
 
