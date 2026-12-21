@@ -1,4 +1,4 @@
-FROM golang:1.27.4-alpine AS builder
+FROM golang:1.27.5-alpine AS builder
 
 WORKDIR /app
 
@@ -20,7 +20,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo \
     -o gitlab_auto_mr .
 
 # Final stage
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 RUN apk --no-cache --no-scripts add ca-certificates
 
